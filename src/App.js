@@ -132,7 +132,8 @@ function App() {
 
       {/* Footer */}
       <footer className="footer">
-        <p>© 2026 New Shop. All Rights Reserved.</p>
+        <p>© 2026 New Shop
+          . All Rights Reserved.</p>
       </footer>
     </div>
   );
